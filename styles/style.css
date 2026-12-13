@@ -50,6 +50,7 @@ address {
 .header__logo {
 	box-sizing: border-box;
 	width: 148px;
+	height: 105px;
 }
 
 .header__address {
@@ -119,22 +120,20 @@ address {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	margin-top: 106px;
 }
 
 .cover__description-text {
-	word-spacing: 20px;
+	word-spacing: 18px;
 	font-size: 22px;
 	font-weight: 400;
 	text-transform: uppercase;
-	line-height: 28px;
 }
 
 .bet-button {
 	background: transparent;
 	color: #ffffff;
 	font-size: 22px;
-	padding: 12px 32px;
+	padding: 11px 32px;
 	border: 1px #ffffff solid;
 	text-transform: uppercase;
 }
@@ -221,14 +220,12 @@ address {
 	text-underline-offset: 5px;
 }
 
-/*___________________________ABOUT X__________________________________ */
-
 .about {
 	display: grid;
 	grid-template-columns: 334px auto;
+	gap: 25px;
 	margin: 0 24px;
 	justify-items: center;
-	padding-top: 35px;
 	min-height: 595px;
 }
 
@@ -257,7 +254,6 @@ address {
 .about__title {
 	font-size: 40px;
 	margin-bottom: 100px;
-	line-height: 47px;
 	text-transform: uppercase;
 }
 
@@ -266,22 +262,23 @@ address {
 	flex-direction: column;
 	gap: 24px;
 	line-height: 24px;
+	max-width: 688px;
 }
 
 .footer {
 	display: grid;
 	grid-template-columns: repeat(3, auto);
-	gap: 133px;
+	gap: 74px;
 	justify-items: center;
 	margin-top: 180px;
-	padding-bottom: 82px;
 }
 
 .footer__address {
 	display: flex;
 	flex-direction: column;
-	max-width: 240px;
+	gap: 6px;
 	align-items: flex-start;
+	max-width: 260px;
 }
 
 .footer__address-link {
@@ -291,6 +288,7 @@ address {
 
 .footer__address-text {
 	overflow-wrap: break-word;
+	font-size: 18px;
 }
 
 .footer__menu-list {
