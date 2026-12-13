@@ -3,8 +3,8 @@ body {
 }
 
 h1,
-h2 {
-	color: #ffffff;
+.cover__description-text {
+	color: #fff;
 }
 
 a {
@@ -21,6 +21,16 @@ ul {
 
 address {
 	font-style: normal;
+}
+
+.address-link {
+	text-decoration-skip-ink: none;
+	text-underline-offset: 3px;
+}
+
+.address-text {
+	overflow-wrap: break-word;
+	font-size: 18px;
 }
 
 .header {
@@ -43,7 +53,7 @@ address {
 	text-underline-offset: 4px;
 }
 
-.header__links-list-item_no-bullit {
+.header__links-list-item:first-of-type {
 	list-style: none;
 }
 
@@ -59,15 +69,6 @@ address {
 	justify-self: end;
 	max-width: 240px;
 	align-items: flex-start;
-}
-
-.header__address-link {
-	text-decoration-skip-ink: none;
-	text-underline-offset: 3px;
-}
-
-.header__address-text {
-	overflow-wrap: break-word;
 }
 
 .cover {
@@ -97,11 +98,12 @@ address {
 	font-weight: 700;
 	line-height: 114.99999999999999%;
 	letter-spacing: 30%;
-	color: #ffffff;
+	color: #fff;
 }
 
 .aligned-text {
 	display: block;
+	margin-right: -0.3em;
 }
 
 .aligned-text_left {
@@ -110,10 +112,12 @@ address {
 
 .aligned-text_center {
 	text-align: center;
+	margin-top: 20px;
 }
 
 .aligned-text_right {
 	text-align: right;
+	margin-top: 20px;
 }
 
 .cover__description {
@@ -175,29 +179,25 @@ address {
 	flex-direction: column;
 	justify-content: space-between;
 	padding: 48px 40px;
+	background-size: cover;
+	background-position: center;
 }
 
 .card_type_film {
 	background-image: url(../images/card-lot-01.jpg);
-	background-size: cover;
-	background-position: center;
 }
 
 .card_type_book {
 	background-image: url(../images/card-lot-02.jpg);
-	background-size: cover;
-	background-position: center;
 }
 
 .card_type_picture {
 	background-image: url(../images/card-lot-03.jpg);
-	background-size: cover;
-	background-position: center;
 }
 
 .card__title {
 	text-decoration: underline;
-	text-decoration-color: #ffffff;
+	text-decoration-color: #fff;
 	text-decoration-thickness: 1px;
 	text-underline-offset: 3px;
 	text-transform: uppercase;
@@ -271,6 +271,7 @@ address {
 	gap: 74px;
 	justify-items: center;
 	margin-top: 180px;
+	padding-bottom: 90px;
 }
 
 .footer__address {
@@ -279,16 +280,6 @@ address {
 	gap: 6px;
 	align-items: flex-start;
 	max-width: 260px;
-}
-
-.footer__address-link {
-	text-decoration-skip-ink: none;
-	text-underline-offset: 3px;
-}
-
-.footer__address-text {
-	overflow-wrap: break-word;
-	font-size: 18px;
 }
 
 .footer__menu-list {
